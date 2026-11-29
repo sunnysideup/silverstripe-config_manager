@@ -24,7 +24,7 @@
     "silverstripe/framework": "^6.0",
     "sunnysideup/table_filter_sort": "dev-main"
   },
-  "extra": [],
+  "extra": {},
   "autoload": {
     "psr-4": {
       "Sunnysideup\\ConfigManager\\": "src/"

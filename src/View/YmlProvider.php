@@ -137,12 +137,10 @@ class YmlProvider extends ModelData
                 $newArray['Classes'][$item['ClassName']]['Properties'] = [];
             }
 
-            if (! isset($newArray['Classes'][$item['ClassName']]['Properties'][$item['Property']])) {
-                $newArray['Classes'][$item['ClassName']]['Properties'][$item['Property']] = [
-                    'PropertyName' => $item['Property'],
-                    'DefaultValue' => $this->bestValue($item['Value']),
-                ];
-            }
+            $newArray['Classes'][$item['ClassName']]['Properties'][$item['Property']] ??= [
+                'PropertyName' => $item['Property'],
+                'DefaultValue' => $this->bestValue($item['Value']),
+            ];
         }
 
         return $newArray;

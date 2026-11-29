@@ -154,8 +154,8 @@ class CheckConfigsController extends Controller
             $finalArray[$id]['IsDefault'] = $values['IsDefault'] ? 'yes' : 'no';
             $finalArray[$id]['HasDefault'] = $values['HasDefault'] ? 'yes' : 'no';
             $finalArray[$id]['HasValue'] = $values['HasValue'] ? 'yes' : 'no';
-            $finalArray[$id]['Value'] = '<pre>' . print_r($values['Value'], 1) . '</pre>';
-            $finalArray[$id]['Default'] = '<pre>' . print_r($values['Default'], 1) . '</pre>';
+            $finalArray[$id]['Value'] = '<pre>' . htmlspecialchars(print_r($values['Value'], true)) . '</pre>';
+            $finalArray[$id]['Default'] = '<pre>' . htmlspecialchars(print_r($values['Default'], true)) . '</pre>';
         }
 
         return $finalArray;
