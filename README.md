@@ -8,13 +8,11 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/config_manager/d/monthly)](https://packagist.org/packages/sunnysideup/config_manager)
 
 
-## Documentation
+## TL;DR
 
+To use this module, please visit:
 
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/config_manager/classes.xhtml)
+/dev/checkconfigs/
 
 
 ## Requirements
